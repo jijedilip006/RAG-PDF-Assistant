@@ -2,10 +2,10 @@
 docling==2.26.0
 
 # LLM Embeddings
-google-genai==0.3.0
+google-genai
 
 # Database client for pgvector
-supabase==2.11.0
+supabase
 
 # Environment variable management
-python-dotenv==1.0.1
+python-dotenv
