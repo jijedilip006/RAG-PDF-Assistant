@@ -1,0 +1,62 @@
+{
+  ".vscode/settings.json": {
+    "mtime": 1795498177.7214217,
+    "seen": 1795792562.9223034,
+    "ast_hash": "a78585d3c5060ed8c3a39cc262bd1a29",
+    "semantic_hash": ""
+  },
+  "ingestion/ingest.py": {
+    "mtime": 1795758501.8786368,
+    "seen": 1795792562.9223034,
+    "ast_hash": "85cceca71011129ee02dd55d9e928f0c",
+    "semantic_hash": ""
+  },
+  "web/next.config.ts": {
+    "mtime": 1792143424.0271137,
+    "seen": 1795792562.9223034,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "web/package.json": {
+    "mtime": 1792143409.8713517,
+    "seen": 1795792562.9223034,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "web/src/app/api/chat/route.ts": {
+    "mtime": 1792143511.0181632,
+    "seen": 1795792562.9223034,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "web/src/app/layout.tsx": {
+    "mtime": 1792143523.144983,
+    "seen": 1795792562.9223034,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "web/src/app/page.tsx": {
+    "mtime": 1792143529.0028195,
+    "seen": 1795792562.9223034,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1795791946.8439987,
+    "seen": 1795792562.9223034,
+    "ast_hash": "3ac428ab2c1e4e97fcbacba955993cf4",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1791501891.7556195,
+    "seen": 1795792562.9223034,
+    "ast_hash": "76936acd6d3c5bbb79bdc2194cb413dc",
+    "semantic_hash": ""
+  },
+  "ingestion/requirements.txt": {
+    "mtime": 1795509305.5821395,
+    "seen": 1795792562.9223034,
+    "ast_hash": "1e01f0a3d564bc1c8a8ea53c43490ba8",
+    "semantic_hash": ""
+  }
+}
