@@ -1,0 +1,104 @@
+{
+  "communities": {
+    "0": [
+      "docling_chunking",
+      "docling_document_converter",
+      "dotenv",
+      "google",
+      "google_genai",
+      "ingestion_ingest",
+      "os",
+      "pathlib",
+      "supabase",
+      "transformers"
+    ],
+    "1": [
+      "ingestion_ingest_embed_text",
+      "ingestion_ingest_process_and_upload",
+      "ingestion_ingest_rationale_38",
+      "ingestion_ingest_rationale_49"
+    ],
+    "2": [
+      "glob",
+      "ingestion_ingest_main"
+    ],
+    "3": [
+      "web_next_config"
+    ],
+    "4": [
+      "web_src_app_api_chat_route"
+    ],
+    "5": [
+      "web_src_app_layout"
+    ],
+    "6": [
+      "web_src_app_page"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2,
+    "1": 0.5,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0
+  },
+  "gods": [
+    {
+      "id": "ingestion_ingest_process_and_upload",
+      "label": "process_and_upload()",
+      "degree": 4
+    },
+    {
+      "id": "ingestion_ingest_embed_text",
+      "label": "embed_text()",
+      "degree": 3
+    },
+    {
+      "id": "ingestion_ingest_main",
+      "label": "main()",
+      "degree": 3
+    },
+    {
+      "id": "ingestion_ingest_rationale_38",
+      "label": "Generates a 768-dimensional vector for a given string using Gemini.",
+      "degree": 1
+    },
+    {
+      "id": "ingestion_ingest_rationale_49",
+      "label": "Parses a PDF, chunks it using HybridChunker, embeds it, and uploads to Supabase.",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "main()",
+      "target": "process_and_upload()",
+      "source_files": [
+        "ingestion/ingest.py",
+        "ingestion/ingest.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 1 → community 2"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `process_and_upload()` connect `Community 1` to `Community 0`, `Community 2`?",
+      "why": "High betweenness centrality (0.088) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `embed_text()` connect `Community 1` to `Community 0`?",
+      "why": "High betweenness centrality (0.082) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `main()` connect `Community 2` to `Community 0`, `Community 1`?",
+      "why": "High betweenness centrality (0.006) - this node is a cross-community bridge."
+    }
+  ]
+}

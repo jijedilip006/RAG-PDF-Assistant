@@ -1,0 +1,20 @@
+# Raw documents & manuals (avoids LLM extraction costs)
+ingestion/data/
+
+# Secrets & environment files
+.env
+.env.*
+ingestion/.env
+web/.env.local
+
+# Python & Node build/dependency folders
+venv/
+.venv/
+__pycache__/
+*.pyc
+web/node_modules/
+web/.next/
+web/out/
+
+# Generated graph output
+graphify-out/
